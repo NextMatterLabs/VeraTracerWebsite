@@ -21,7 +21,7 @@ const code: Seg[][] = [
     { kind: "kw", text: "let" },
     { kind: "plain", text: " active = " },
     { kind: "fn", text: "filter" },
-    { kind: "plain", text: "(raw, status, " },
+    { kind: "plain", text: "(raw, status == " },
     { kind: "str", text: '"active"' },
     { kind: "plain", text: ")" },
   ],
@@ -34,7 +34,7 @@ const code: Seg[][] = [
   [
     { kind: "fn", text: "export.csv" },
     { kind: "plain", text: "(report, " },
-    { kind: "str", text: '"data/active-customers.csv"' },
+    { kind: "str", text: '"outputs/active-customers.csv"' },
     { kind: "plain", text: ")" },
   ],
 ];
@@ -67,9 +67,6 @@ export function VeraScriptSection() {
     <section id="language" className="scroll-mt-6 bg-white pb-14 pt-24 md:pb-16 md:pt-28">
       <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-14 px-5 md:grid-cols-2 md:gap-16">
         <Reveal>
-          <span className="mb-3.5 block font-mono text-xs uppercase tracking-[0.08em] text-brand-blue">
-            VeraScript
-          </span>
           <h2 className="mb-4 text-balance font-heading text-[clamp(28px,3.4vw,40px)] font-semibold leading-[1.15]">
             A workflow you can read out loud
           </h2>
@@ -93,7 +90,7 @@ export function VeraScriptSection() {
           </Stagger>
 
           <Link
-            href="/docs/verascript"
+            href="/docs/script"
             className="group inline-flex items-center gap-2 text-sm font-medium text-brand-blue"
           >
             Read the VeraScript reference
@@ -102,7 +99,7 @@ export function VeraScriptSection() {
         </Reveal>
 
         <Reveal>
-          <div className="overflow-hidden rounded-2xl border border-brand-line bg-white shadow-[0_20px_50px_rgba(11,31,63,0.08)]">
+          <div className="overflow-hidden rounded-2xl border border-brand-line bg-white shadow-[0_2px_4px_rgba(11,31,63,0.04),0_16px_40px_rgba(11,31,63,0.08)]">
             <div className="flex items-center gap-2 border-b border-brand-line bg-brand-bg-2 px-4 py-3">
               <span className="size-2.5 rounded-full bg-[#ec6a5e]" />
               <span className="size-2.5 rounded-full bg-[#f4bf4f]" />

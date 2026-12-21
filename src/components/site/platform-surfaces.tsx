@@ -22,7 +22,7 @@ const surfaces = [
     eyebrow: "Language",
     title: "VeraScript",
     body: "A small, readable language for data workflows. Each statement is a step, and every step you name becomes a checkpoint you can return to.",
-    href: "/docs/verascript",
+    href: "/docs/script",
     cta: "Read the reference",
     status: "load.csv · filter · select · export.csv",
   },
@@ -32,7 +32,7 @@ const surfaces = [
     eyebrow: "Cloud",
     title: "Hosted runs",
     body: "Push a workflow off your laptop and run it on shared infrastructure — same script, same checkpoints, without tying up your machine.",
-    href: "/docs/hosted-runs",
+    href: "/docs/app/hosted-runs",
     cta: "See how runs work",
     status: "In development",
   },
@@ -53,9 +53,6 @@ export function PlatformSurfaces() {
     <section id="platform" className="bg-brand-bg-2 py-12 md:py-16">
       <div className="mx-auto max-w-6xl px-5">
         <Reveal className="mb-14 max-w-xl">
-          <span className="mb-3.5 block font-mono text-xs uppercase tracking-[0.08em] text-brand-blue">
-            Platform
-          </span>
           <h2 className="mb-4 text-balance font-heading text-[clamp(28px,3.4vw,40px)] font-semibold leading-[1.15]">
             More than a desktop app
           </h2>
@@ -72,11 +69,11 @@ export function PlatformSurfaces() {
               <Link
                 href={href}
                 id={id}
-                className="group flex h-full scroll-mt-6 flex-col rounded-2xl border border-brand-line bg-white p-8 shadow-[0_10px_36px_rgba(11,31,63,0.05)] transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-blue/30 hover:shadow-[0_16px_44px_rgba(11,31,63,0.09)]"
+                className="group flex h-full scroll-mt-6 flex-col rounded-2xl border border-brand-line bg-white p-8 transition-colors duration-200 hover:border-brand-blue/40"
               >
                 <div className="mb-5 flex items-center justify-between">
-                  <span className="flex size-10 items-center justify-center rounded-lg bg-gradient-to-br from-brand-blue to-brand-indigo transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
-                    <Icon className="size-5 text-white" strokeWidth={2.25} />
+                  <span className="flex text-brand-blue">
+                    <Icon className="size-5" strokeWidth={1.75} />
                   </span>
                   <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-brand-muted-2">
                     {eyebrow}
@@ -96,7 +93,7 @@ export function PlatformSurfaces() {
                   </span>
                   <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-medium text-brand-blue">
                     {cta}
-                    <ArrowUpRight className="size-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    <ArrowUpRight className="size-4" />
                   </span>
                 </div>
               </Link>

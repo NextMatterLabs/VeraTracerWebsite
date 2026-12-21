@@ -19,7 +19,7 @@ export function Footer({ footnotes }: { footnotes?: Footnote[] }) {
         { href: "/desktop", label: t.footer.veraTracerDesktop },
         { href: "/pricing", label: t.nav.pricing },
         { href: "/platform", label: t.footer.signIn },
-        { href: "/docs/hosted-runs", label: t.footer.cloudRuns },
+        { href: "/docs/app/hosted-runs", label: t.footer.cloudRuns },
         { href: "/#connectors", label: t.footer.connectors },
       ],
     },
@@ -27,11 +27,11 @@ export function Footer({ footnotes }: { footnotes?: Footnote[] }) {
       title: t.footer.learn,
       links: [
         { href: "/docs", label: t.footer.documentation },
-        { href: "/docs/getting-started", label: t.footer.gettingStarted },
-        { href: "/docs/tutorial", label: t.footer.workedExample },
+        { href: "/docs/script/first-script", label: t.footer.gettingStarted },
+        { href: "/docs/script/recipes", label: t.footer.workedExample },
         { href: "/vs/notebooks", label: t.footer.vsNotebooks },
-        { href: "/docs/checkpoints", label: t.footer.checkpoints },
-        { href: "/docs/verascript", label: t.footer.veraScript },
+        { href: "/docs/script/guide/checkpoints", label: t.footer.checkpoints },
+        { href: "/docs/script", label: t.footer.veraScript },
       ],
     },
     {
@@ -65,9 +65,9 @@ export function Footer({ footnotes }: { footnotes?: Footnote[] }) {
         <div className="flex flex-wrap gap-x-14 gap-y-8">
           {columns.map((col) => (
             <div key={col.title}>
-              <h5 className="mb-3.5 font-mono text-[11px] uppercase tracking-[0.06em] text-brand-muted-2">
+              <h2 className="mb-3.5 font-mono text-[11px] uppercase tracking-[0.06em] text-brand-muted-2">
                 {col.title}
-              </h5>
+              </h2>
               {col.links.map((link) => (
                 <Link
                   key={col.title + link.label}
@@ -106,7 +106,7 @@ export function Footer({ footnotes }: { footnotes?: Footnote[] }) {
                   <a
                     href={`#fnref-${i + 1}`}
                     aria-label={`${t.footer.backToReference} ${i + 1}`}
-                    className="text-brand-blue transition-colors hover:text-brand-indigo"
+                    className="text-brand-blue transition-colors hover:text-brand-blue-hover"
                   >
                     ↩
                   </a>

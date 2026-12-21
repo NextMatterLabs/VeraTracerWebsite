@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { catalog } from "@/content/script/language";
 import Link from "next/link";
 import { PageShell } from "@/components/site/page-shell";
 
@@ -44,7 +45,6 @@ const rows: { q: string; nb: string; vt: string }[] = [
 export default function NotebooksPage() {
   return (
     <PageShell
-      eyebrow="Comparison"
       title="VeraTracer vs notebooks"
       lede="Notebooks are the default tool for exploratory analysis, and deservedly so. This page is about the one thing they are genuinely bad at — and it happens to be the thing VeraTracer is built around."
     >
@@ -65,7 +65,7 @@ export default function NotebooksPage() {
         </li>
         <li>
           <strong>The ecosystem.</strong> Any Python library, immediately.
-          VeraScript has four statements.
+          VeraScript has {catalog.length} operations, built for audit tests, and nothing outside them.
         </li>
         <li>
           <strong>Teaching and reporting.</strong> A notebook is a document. A
@@ -105,7 +105,7 @@ export default function NotebooksPage() {
       <h2>What VeraTracer does instead</h2>
       <p>
         The script is the single order of execution. Steps become{" "}
-        <Link href="/docs/checkpoints">checkpoints</Link> derived from the file
+        <Link href="/docs/script/guide/checkpoints">checkpoints</Link> derived from the file
         itself, so there is no second source of truth to fall out of sync. Re-running
         means selecting a range, and everything outside that range keeps state
         it already computed.
@@ -121,13 +121,13 @@ export default function NotebooksPage() {
         <table className="w-full min-w-[620px] border-collapse text-[14px]">
           <thead>
             <tr className="border-b border-brand-line">
-              <th className="w-[22%] px-5 py-3 text-left font-mono text-[10.5px] uppercase tracking-[0.07em] text-brand-muted-2">
+              <th className="w-[22%] px-5 py-3 text-left font-mono text-[11.5px] uppercase tracking-[0.07em] text-brand-muted-2">
                 Task
               </th>
-              <th className="px-5 py-3 text-left font-mono text-[10.5px] uppercase tracking-[0.07em] text-brand-muted-2">
+              <th className="px-5 py-3 text-left font-mono text-[11.5px] uppercase tracking-[0.07em] text-brand-muted-2">
                 Notebook
               </th>
-              <th className="px-5 py-3 text-left font-mono text-[10.5px] uppercase tracking-[0.07em] text-[#1D5FE0]">
+              <th className="px-5 py-3 text-left font-mono text-[11.5px] uppercase tracking-[0.07em] text-[#1D5FE0]">
                 VeraTracer
               </th>
             </tr>
@@ -181,7 +181,7 @@ export default function NotebooksPage() {
       <hr />
       <p>
         The clearest way to see the difference is the{" "}
-        <Link href="/docs/tutorial">worked example</Link>, where the first
+        <Link href="/docs/script/recipes">worked example</Link>, where the first
         hypothesis turns out to be wrong and the branch is what saves the
         afternoon.
       </p>
